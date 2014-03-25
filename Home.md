@@ -1,1 +1,2 @@
-Welcome to the blogo wiki!
+Documentation:
+* [[FAQ]]
