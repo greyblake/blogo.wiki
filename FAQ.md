@@ -12,3 +12,14 @@ class Blogo::ApplicationController < ::ApplicationController
   skip_before_filter :authorize
 end
 ```
+
+## How to use localization (I18n)
+Add to Gemfile:
+```
+gem 'rails-i18n'
+```
+Configure rails application to use a location you need by default (example for `pt-BR`):
+```
+    config.i18n.default_locale = :'pt-BR'
+    config.i18n.available_locales = ['pt-BR']
+```
