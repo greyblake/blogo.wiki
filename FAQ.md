@@ -23,4 +23,4 @@ Configure rails application to use a locale you need by default (example for `pt
 config.i18n.default_locale = :'pt-BR'
 config.i18n.available_locales = ['pt-BR']
 ```
-Check the available locales in [config/locales](https://github.com/greyblake/blogo/tree/master/config/locales), feel free to send pull request if the location you need is missing.
+Check the available locales in [config/locales](https://github.com/greyblake/blogo/tree/master/config/locales), feel free to send a pull request if the location that you need is missing.
