@@ -24,3 +24,10 @@ config.i18n.default_locale = :'pt-BR'
 config.i18n.available_locales = ['pt-BR']
 ```
 Check the available locales in [config/locales](https://github.com/greyblake/blogo/tree/master/config/locales), feel free to send a pull request if the location that you need is missing.
+
+## How to use Disqus
+By setting this line in the initializer:
+```
+  config.disqus_shortname = 'example'
+```
+Comments will be activated under blog posts.
