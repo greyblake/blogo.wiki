@@ -31,3 +31,11 @@ By setting this line in the initializer:
   config.disqus_shortname = 'example'
 ```
 Comments will be activated under blog posts.
+
+## How to yield recent posts and tags
+You can fetch recent posts by calling
+```
+# Get last 3 posts
+Blogo::Post.order("DESC created_at").last(3)
+```
+Same with tags.
